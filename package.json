@@ -1,0 +1,38 @@
+{
+  "name": "@mavenoutline/crud-modal",
+  "version": "0.2.0",
+  "description": "Reusable, configurable CRUD modal widget for Laravel + Inertia + React + ShadCN UI (Radix/Tailwind)",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.cjs.js"
+    }
+  },
+  "sideEffects": false,
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch --sourcemap"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "@tanstack/react-query": ">=5",
+    "axios": ">=1",
+    "@radix-ui/react-dialog": ">=1"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.1",
+    "typescript": "^5.5.0"
+  },
+  "author": "MavenOutline",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avenoutline/crud-modal.git"
+  }
+}
